@@ -1,0 +1,6 @@
+PROYECTO INTEGRADOR INTERMEDIO II - HITO 5
+Proyecto: Plataforma web de gestión y reserva de paquetes turísticos con recomendación de lugares poco conocidos
+Estudiante: Camila Juliana Soria Avalos
+
+ENLACE AL VIDEO DE DEMOSTRACIÓN (GOOGLE DRIVE):
+https://drive.google.com/drive/folders/1D0Ujr44xlEoprPa7z6g1O-iyKocVVtwv
