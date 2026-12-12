@@ -8,5 +8,3 @@ https://app.asana.com/1/1219795691669768/project/1219799117706254/list/121979951
 2. PLANIFICACIÓN DEL PRODUCTO (JIRA):
 https://bolichoco39.atlassian.net/jira/software/projects/KAN/boards/1
 
-3. REPOSITORIO GITHUB:
-https://github.com/CamilaSoria/PII2-
