@@ -1,0 +1,79 @@
+{% load static %}<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Turismo La Paz{% endblock %} · SRTI</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+  <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg app-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="{% url 'landing' %}"><span class="brand-mark">🏔️</span> SRTI La Paz</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      {% with ruta=request.resolver_match.url_name %}
+      <ul class="navbar-nav me-auto ms-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.namespace == 'inventory' %}active{% endif %}" href="{% url 'inventory:lista_paquetes' %}">Paquetes</a></li>
+        {% if user.is_authenticated and not user.is_staff %}
+          <li class="nav-item"><a class="nav-link {% if ruta == 'mis_reservas' %}active{% endif %}" href="{% url 'bookings:mis_reservas' %}">Mis reservas</a></li>
+        {% endif %}
+        {% if user.is_staff %}
+          <li class="nav-item"><a class="nav-link {% if ruta == 'dashboard' %}active{% endif %}" href="{% url 'authentication:dashboard' %}">Panel</a></li>
+          <li class="nav-item"><a class="nav-link {% if ruta == 'reporte_ventas' %}active{% endif %}" href="{% url 'bookings:reporte_ventas' %}">Ventas</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'admin:index' %}">Administración</a></li>
+        {% endif %}
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        {% if user.is_authenticated %}
+          <a href="{% url 'authentication:perfil' %}" class="d-flex align-items-center gap-2 text-decoration-none text-dark fw-semibold me-2">
+            <span class="avatar">{{ user.nombre|slice:":1"|upper }}</span><span class="d-none d-xl-inline">{{ user.nombre }}</span>
+          </a>
+          <form method="post" action="{% url 'authentication:logout' %}" class="m-0">{% csrf_token %}
+            <button class="btn btn-outline-primary btn-sm" type="submit">Salir</button>
+          </form>
+        {% else %}
+          <a class="btn btn-link text-decoration-none fw-bold" href="{% url 'authentication:login' %}">Ingresar</a>
+          <a class="btn btn-primary btn-sm" href="{% url 'authentication:registro' %}">Crear cuenta</a>
+        {% endif %}
+      </div>
+      {% endwith %}
+    </div>
+  </div>
+</nav>
+
+{% if messages %}
+<div class="toast-zone" id="avisos">
+  {% for m in messages %}
+    <div class="alert alert-{% if m.tags == 'error' %}danger{% elif m.tags == 'success' %}success{% elif m.tags == 'warning' %}warning{% else %}info{% endif %} alert-dismissible fade show" role="alert">
+      {{ m }}
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+<main class="container flex-grow-1 pb-5">
+  {% block content %}{% endblock %}
+</main>
+
+<footer class="app-footer text-center">
+  <div class="container">SRTI La Paz · Plataforma de turismo · La Paz, Bolivia</div>
+</footer>
+
+<script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+<script>
+  // Los avisos se ocultan solos a los 6 s
+  setTimeout(function () {
+    document.querySelectorAll('#avisos .alert').forEach(function (a) { bootstrap.Alert.getOrCreateInstance(a).close(); });
+  }, 6000);
+</script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

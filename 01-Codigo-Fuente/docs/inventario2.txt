@@ -1,0 +1,591 @@
+== CLASES Y FUNCIONES POR ARCHIVO ==
+./apps/authentication/__init__.py (0 lineas): 
+./apps/authentication/admin.py (57 lineas): activar_usuarios, desactivar_usuarios, CustomUserAdmin
+./apps/authentication/apps.py (9 lineas): AuthenticationConfig, ready
+./apps/authentication/forms.py (92 lineas): RegistroTuristaForm, EditarPerfilForm, Meta, clean, save, Meta, __init__, save
+./apps/authentication/models.py (136 lineas): UsuarioManager, Usuario, Rol, UsuarioRol, Auditoria, registrar_login, registrar_logout, registrar_login_fallido, create_user, create_superuser, __str__, Meta, __str__, Meta, __str__, Meta, __str__
+./apps/authentication/tests.py (3 lineas): 
+./apps/authentication/urls.py (38 lineas): 
+./apps/authentication/views.py (325 lineas): login_usuario, dashboard, registro_turista, verificacion_pendiente, perfil_turista, activar_cuenta, reenviar_enlace, solicitar_restablecimiento, restablecer_password_confirmar
+./apps/bookings/__init__.py (1 lineas): 
+./apps/bookings/admin.py (31 lineas): ReservaAdmin, PagoAdmin
+./apps/bookings/apps.py (11 lineas): BookingsConfig, ready
+./apps/bookings/models.py (118 lineas): Reserva, Pago, crear_reserva_con_hotel_seguro, Meta, calcular_monto_total, save, __str__, Meta, __str__
+./apps/bookings/signals.py (29 lineas): devolver_cupos_por_cancelacion
+./apps/bookings/tests.py (3 lineas): 
+./apps/bookings/urls.py (18 lineas): 
+./apps/bookings/views.py (264 lineas): crear_reserva_transaccional, webhook_pagos, cancelar_reserva_turista, checkout_pago, reporte_ventas
+./apps/core_intelligence/__init__.py (0 lineas): 
+./apps/core_intelligence/admin.py (3 lineas): 
+./apps/core_intelligence/apps.py (6 lineas): CoreIntelligenceConfig
+./apps/core_intelligence/management/commands/entrenar_ia.py (14 lineas): Command, handle
+./apps/core_intelligence/models.py (3 lineas): 
+./apps/core_intelligence/tests.py (3 lineas): 
+./apps/core_intelligence/utils.py (86 lineas): limpiar_texto, calcular_tf, entrenar_motor_tfidf
+./apps/core_intelligence/views.py (3 lineas): 
+./apps/gestion/__init__.py (0 lineas): 
+./apps/gestion/admin.py (3 lineas): 
+./apps/gestion/apps.py (7 lineas): GestionConfig
+./apps/gestion/forms.py (376 lineas): AdminEditarUsuarioForm, PaqueteForm, MultiFileInput, PuntoDeInteresForm, MultiFileInput, DestinoForm, RutaForm, BaseParadaRutaFormSet, POISelectConCoordenadas, BaseParadaRutaFormSet, MultiFileInputHoteles, HotelForm, MultiFileInput, PaqueteForm, Meta, Meta, __init__, Meta, __init__, Meta, Meta, clean, clean, create_option, clean, __init__, Meta, clean_imagenes_multiples, __init__, Meta
+./apps/gestion/models.py (3 lineas): 
+./apps/gestion/tests.py (3 lineas): 
+./apps/gestion/urls.py (70 lineas): 
+./apps/gestion/views.py (982 lineas): eliminar_foto_galeria, asignar_portada_poi, UsuariosListView, UsuarioUpdateView, AlternarEstadoUsuarioView, bandeja_moderacion, administrar_paquetes, editar_paquete, eliminar_paquete, administrar_pois, editar_poi, eliminar_poi, eliminar_foto_galeria, asignar_portada_poi, alternar_estado_poi, DestinoListView, DestinoCreateView, DestinoUpdateView, DestinoDeleteView, eliminar_foto_destino, reordenar_portada_destino, RutaListView, RutaCreateView, RutaUpdateView, RutaDeleteView, HotelListView, HotelCreateView, HotelUpdateView, HotelDeleteView, eliminar_foto_hotel, asignar_portada_hotel, ServicioHotelListView, ServicioHotelCreateView, ServicioHotelUpdateView, ServicioHotelDeleteView, gestion_temporadas, eliminar_temporada, PaqueteListView, PaqueteCreateView, PaqueteUpdateView, PaqueteDeleteView, eliminar_foto_paquete, asignar_portada_paquete, test_func, get_queryset, render_to_response, test_func, form_valid, test_func, post, form_valid, form_valid, post, get_context_data, form_valid, get_context_data, form_valid, post, get_context_data, post, form_valid, get_context_data, post, form_valid, delete, delete, get_context_data, form_valid, get_context_data, form_valid, post
+./apps/inventory/__init__.py (0 lineas): 
+./apps/inventory/admin.py (91 lineas): aprobar_pois, activar_paquetes, desactivar_paquetes, ItinerarioDiaInline, InventarioHabitacionInline, PuntoDeInteresAdmin, PaqueteAdmin, HotelAdmin
+./apps/inventory/apps.py (6 lineas): InventoryConfig
+./apps/inventory/forms.py (0 lineas): 
+./apps/inventory/models.py (180 lineas): Categoria, Paquete, ItinerarioDia, Hotel, InventarioHabitacion, GuiaTuristico, AsignacionLogistica, PuntoDeInteres, Meta, __str__, Meta, __str__, Meta, __str__, Meta, __str__, Meta, __str__, Meta, __str__, Meta, clean, save, __str__, Meta, __str__
+./apps/inventory/tests.py (3 lineas): 
+./apps/inventory/urls.py (12 lineas): 
+./apps/inventory/views.py (38 lineas): lista_paquetes, detalle_paquete
+./apps/landing/__init__.py (0 lineas): 
+./apps/landing/admin.py (3 lineas): 
+./apps/landing/apps.py (6 lineas): LandingConfig
+./apps/landing/forms.py (34 lineas): FormularioLanding, Meta, __init__
+./apps/landing/models.py (33 lineas): LeadInformativo, Meta, __str__
+./apps/landing/tests.py (3 lineas): 
+./apps/landing/urls.py (7 lineas): 
+./apps/landing/views.py (25 lineas): landing_page, pagina_gracias
+./inventario.py (70 lineas): p, run, walk
+./inventario2.py (112 lineas): p, run, files
+./manage.py (22 lineas): main
+./srti_core/__init__.py (0 lineas): 
+./srti_core/asgi.py (16 lineas): 
+./srti_core/settings.py (163 lineas): 
+./srti_core/urls.py (22 lineas): 
+./srti_core/wsgi.py (16 lineas): 
+./test_webhook.py (40 lineas): 
+./tests/test_plan_6.py (172 lineas): MockPOI, MockHabitacion, SistemaPlanPruebasCompletoTest, __init__, __init__, decrementar_inventario_atomico, setUp, test_cp01_autenticacion_exitosa, test_cp02_autenticacion_fallida, test_cp03_rbac_restriccion_acceso_admin, test_cp04_core_inteligente_recomendacion_priorizada, test_cp05_reserva_sin_cupos_disponibles, test_cp06_pasarela_pagos_firma_hmac_invalida, test_cp07_moderacion_poi_creacion_pendiente, test_cp08_moderacion_poi_aprobacion_flujo, test_cp09_inventario_hoteles_decremento_atomico, test_cp10_reportes_bi_exportacion_excel
+
+== ARCHIVOS DE PRUEBAS ==
+./apps/authentication/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./apps/bookings/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./apps/core_intelligence/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./apps/gestion/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./apps/inventory/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./apps/landing/tests.py | def test_: 0 | lineas: 3
+   primeras lineas: from django.test import TestCase //  // # Create your tests here.
+./test_webhook.py | def test_: 0 | lineas: 40
+   primeras lineas: import hmac // import hashlib // import json // import urllib.request //  // # 1. Configura el ID real de la reserva que quieres pagar en tu base de datos // ID_DE_TU_RESERVA_REAL = 10  # <-- ¡Cambia este número por el que tengas en el sistema! //  // payload_dict = { //     "reserva_id": ID_DE_TU_RESERVA_REAL,  //     "estado": "aprobado", //     "transaccion_id": "TXN-99887766"
+./tests/test_plan_6.py | def test_: 10 | lineas: 172
+
+== CORE_INTELLIGENCE ==
+--- ./apps/core_intelligence/admin.py ---
+from django.contrib import admin
+
+# Register your models here.
+--- ./apps/core_intelligence/apps.py ---
+from django.apps import AppConfig
+
+
+class CoreIntelligenceConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.core_intelligence'  # <--- Asegúrate de que diga esto
+--- ./apps/core_intelligence/management/commands/entrenar_ia.py ---
+from django.core.management.base import BaseCommand
+from apps.core_intelligence.utils import entrenar_motor_tfidf
+
+class Command(BaseCommand):
+    help = 'Calcula y actualiza los vectores TF-IDF de todos los Puntos de Interés aprobados.'
+
+    def handle(self, *args, **options):
+        self.stdout.write(self.style.WARNING('Iniciando el entrenamiento del Core Inteligente (TF-IDF)...'))
+        
+        # Disparamos la función matemática que escribimos en la Tarea 5.2
+        resultado = entrenar_motor_tfidf()
+        
+        # Mostramos el resultado final en la terminal en un bonito color verde de éxito
+        self.stdout.write(self.style.SUCCESS(resultado))
+--- ./apps/core_intelligence/models.py ---
+from django.db import models
+
+# Create your models here.
+--- ./apps/core_intelligence/tests.py ---
+from django.test import TestCase
+
+# Create your tests here.
+--- ./apps/core_intelligence/utils.py ---
+import math
+import re
+import json
+from apps.inventory.models import PuntoInteres
+
+# Lista básica de palabras vacías (Stopwords) en español para limpiar las descripciones de La Paz
+STOPWORDS = set([
+    'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'de', 'del', 'a', 'al', 
+    'en', 'y', 'o', 'no', 'si', 'su', 'sus', 'para', 'con', 'por', 'es', 'son', 
+    'un', 'con', 'para', 'este', 'esta', 'estos', 'estas', 'que', 'como', 'muy'
+])
+
+def limpiar_texto(texto):
+    """Convierte a minúsculas, elimina tildes, caracteres especiales y limpia el texto."""
+    if not texto:
+        return []
+    texto = texto.lower()
+    # Reemplazos básicos de tildes
+    texto = re.sub(r'[áàäâ]', 'a', texto)
+    texto = re.sub(r'[éèëê]', 'e', texto)
+    texto = re.sub(r'[íìïî]', 'i', texto)
+    texto = re.sub(r'[óòöô]', 'o', texto)
+    texto = re.sub(r'[úùüû]', 'u', texto)
+    # Dejar solo letras y espacios
+    palabras = re.findall(r'[a-zñ]+', texto)
+    # Filtrar stopwords
+    return [p for p in palabras if p not in STOPWORDS and len(p) > 2]
+
+def calcular_tf(tokens):
+    """Calcula la frecuencia de término (TF) normalizada para un texto."""
+    tf = {}
+    if not tokens:
+        return tf
+    for token in tokens:
+        tf[token] = tf.get(token, 0) + 1
+    
+    # Normalizamos dividiendo entre el total de palabras del texto
+    total = len(tokens)
+    for token in tf:
+        tf[token] = tf[token] / total
+    return tf
+
+
+def entrenar_motor_tfidf():
+    """Calcula el vector TF-IDF de todos los POIs APROBADOS y los guarda en la Base de Datos."""
+    # 1. Traer solo los POIs que ya pasaron por el flujo de moderación y están APROBADOS
+    pois = PuntoInteres.objects.filter(estado='APROBADO')
+    total_documentos = pois.count()
+    
+    if total_documentos == 0:
+        return "No hay suficientes POIs aprobados para entrenar el motor."
+
+    # 2. Tokenizar todos los documentos y contar en cuántos aparece cada palabra (para el IDF)
+    documentos_tokens = {}
+    conteo_documentos_con_termino = {}
+    
+    for poi in pois:
+        # Combinamos el nombre, la categoría y la descripción para darle contexto semántico rico a la IA
+        texto_completo = f"{poi.nombre} {poi.categoria} {poi.descripcion}"
+        tokens = limpiar_texto(texto_completo)
+--- ./apps/core_intelligence/views.py ---
+from django.shortcuts import render
+
+# Create your views here.
+
+== BUSQUEDAS EN EL CODIGO ==
+
+-- tfidf/coseno --
+./apps/core_intelligence/management/commands/entrenar_ia.py:2: from apps.core_intelligence.utils import entrenar_motor_tfidf
+./apps/core_intelligence/management/commands/entrenar_ia.py:5: help = 'Calcula y actualiza los vectores TF-IDF de todos los Puntos de Interés aprobados.'
+./apps/core_intelligence/management/commands/entrenar_ia.py:8: self.stdout.write(self.style.WARNING('Iniciando el entrenamiento del Core Inteligente (TF-IDF)...'))
+./apps/core_intelligence/management/commands/entrenar_ia.py:11: resultado = entrenar_motor_tfidf()
+./apps/core_intelligence/utils.py:44: def entrenar_motor_tfidf():
+./apps/core_intelligence/utils.py:45: """Calcula el vector TF-IDF de todos los POIs APROBADOS y los guarda en la Base de Datos."""
+./apps/core_intelligence/utils.py:73: # 4. Calcular el vector final TF-IDF para cada POI y guardarlo en su JSONField
+./apps/core_intelligence/utils.py:83: poi.vector_tfidf = vector_poi
+./apps/inventory/templates/inventory/proponer_poi.html:25: <div class="form-text text-muted">Describe la historia, el clima o detalles clave. El Core Inteligente usará este texto para calcular recomendaciones 
+./apps/landing/templates/landing/index.html:56: <p class="text-slate-600 text-sm mt-1">Algoritmos basados en contenido (TF-IDF) y similitudes colaborativas que se adaptan con precisión a tu perfil d
+./inventario2.py:49: "tfidf/coseno": r"tfidf|tf-idf|cosine|coseno|similitud",
+
+-- hmac/firma --
+./apps/bookings/templates/bookings/checkout.html:36: Para efectos de la evaluación, este botón simula la respuesta asíncrona del procesador bancario enviando un Webhook firmado con <strong>HMAC-SHA256</s
+./apps/bookings/templates/bookings/checkout.html:63: // 3. Generamos la firma criptográfica en el Frontend usando HMAC-SHA256
+./apps/bookings/templates/bookings/checkout.html:64: const hash = CryptoJS.HmacSHA256(payloadString, claveSecreta);
+./apps/bookings/templates/bookings/checkout.html:72: "X-Signature": firmaCriptografica  // Metemos la firma en los Headers
+./apps/bookings/views.py:1: import hmac
+./apps/bookings/views.py:109: firma_recibida = request.headers.get('X-Signature')
+./apps/bookings/views.py:116: firma_calculada = hmac.new(
+./apps/bookings/views.py:123: if hmac.compare_digest(firma_recibida, firma_calculada):
+./apps/landing/templates/landing/index.html:156: <p class="flex items-center gap-2.5 text-sm text-slate-600 font-medium">✅ <span class="text-slate-700 font-bold">Seguridad Cifrada:</span> Transaccion
+./inventario2.py:50: "hmac/firma": r"hmac|x-signature|compare_digest",
+./test_webhook.py:1: import hmac
+./test_webhook.py:18: firma = hmac.new(key=SECRET_KEY.encode('utf-8'), msg=payload_bytes, digestmod=hashlib.sha256).hexdigest()
+
+-- cupos/transacciones --
+./apps/bookings/models.py:98: with transaction.atomic():
+./apps/bookings/models.py:101: inventario = InventarioHabitacion.objects.select_for_update().get(id=inventario_id)
+./apps/bookings/models.py:102: if inventario.cupo_disponible <= 0:
+./apps/bookings/models.py:104: inventario.cupo_disponible -= 1
+./apps/bookings/signals.py:15: with transaction.atomic():
+./apps/bookings/signals.py:24: inventario = InventarioHabitacion.objects.select_for_update().get(
+./apps/bookings/signals.py:27: if inventario.cupo_disponible < inventario.cupo_total:
+./apps/bookings/signals.py:28: inventario.cupo_disponible += 1
+./apps/bookings/views.py:25: @transaction.atomic
+./apps/bookings/views.py:40: paquete_db = Paquete.objects.select_for_update().get(id=paquete.id)
+./apps/bookings/views.py:53: inventario = InventarioHabitacion.objects.select_for_update().get(id=habitacion_id, paquete=paquete_db)
+./apps/bookings/views.py:54: if inventario.cupo_disponible <= 0:
+
+-- control de acceso --
+./apps/authentication/admin.py:22: list_display = ['email', 'nombre', 'apellido', 'is_active', 'intentos_fallidos', 'bloqueado_hasta', 'is_staff']
+./apps/authentication/admin.py:27: list_filter = ['is_active', 'is_staff', 'pais_origen']
+./apps/authentication/admin.py:40: ('Permisos y Roles', {'fields': ('is_active', 'is_staff', 'is_superuser', 'groups', 'user_permissions')}),
+./apps/authentication/models.py:18: extra_fields.setdefault('is_staff', True)
+./apps/authentication/models.py:36: is_staff = models.BooleanField(default=False)
+./apps/authentication/views.py:3: from django.contrib.auth.decorators import login_required
+./apps/authentication/views.py:82: @login_required
+./apps/authentication/views.py:140: @login_required
+./apps/bookings/views.py:7: from django.contrib.auth.decorators import login_required
+./apps/bookings/views.py:24: @login_required
+./apps/bookings/views.py:159: @login_required
+./apps/bookings/views.py:186: @login_required
+
+-- mapa --
+./apps/gestion/templates/gestion/ventas/editar_poi.html:172: <script src="{% static 'js/leaflet.js' %}"></script>
+./apps/gestion/templates/gestion/ventas/editar_poi.html:179: // Despertar el mapa líquido de Leaflet para corregir fallos visuales de tamaño
+./inventario2.py:53: "mapa": r"leaflet|mapbox|google\.maps|openstreetmap",
+./static/js/hoteles_habitacion.js:79: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+./static/js/hoteles_habitacion.js:80: attribution: '© OpenStreetMap contributors'
+./static/js/hoteles_habitacion.js:111: const div = L.DomUtil.create('div', 'leaflet-bar custom-search-box');
+./static/js/hoteles_habitacion.js:130: fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(texto)}&limit=1`)
+./static/js/leaflet.js:2: * Leaflet 1.9.4+v1.d15112c, a JS library for interactive maps. https://leafletjs.com
+./static/js/leaflet.js:5: !function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"function"==typeof define&&define.amd?define(["exports"],e):e((t="undef
+./static/js/leaflet.js:6: //# sourceMappingURL=leaflet.js.map
+./static/js/mapa_poi.js:19: attribution: '© OpenStreetMap contributors'
+./static/js/mapa_poi.js:53: attribution: '© OpenStreetMap contributors'
+
+-- favoritos --
+./apps/authentication/templates/authentication/feed_joyas.html:126: 📌 <span id="contador-fav-{{ poi.id }}">{{ poi.usuarios_favoritos.count }}</span> viajeros guardaron esto
+./apps/authentication/templates/authentication/feed_joyas.html:130: class="btn btn-sm btn-fav-toggle rounded-pill fw-semibold px-3 {% if request.user in poi.usuarios_favoritos.all %}btn-danger{% else %}btn-outline-dang
+./apps/authentication/templates/authentication/feed_joyas.html:132: data-url="{% url 'authentication:modificar_favorito_joya' poi.id %}"
+./apps/authentication/templates/authentication/feed_joyas.html:134: ❤️ {% if request.user in poi.usuarios_favoritos.all %}Guardado{% else %}Guardar Lugar{% endif %}
+./apps/authentication/templates/authentication/feed_joyas.html:152: <script src="{% static 'js/favoritos.js' %}"></script>
+./apps/authentication/templates/authentication/mis_favoritos.html:18: <div class="row" id="contenedor-favoritos">
+./apps/authentication/templates/authentication/mis_favoritos.html:19: {% if favoritos %}
+./apps/authentication/templates/authentication/mis_favoritos.html:20: {% for poi in favoritos %}
+./apps/authentication/templates/authentication/mis_favoritos.html:51: data-url="{% url 'authentication:modificar_favorito_joya' poi.id %}"
+./apps/authentication/templates/authentication/mis_favoritos.html:72: <script src="{% static 'js/favoritos.js' %}"></script>
+./apps/authentication/templates/authentication/mis_favoritos.html:73: <script src="{% static 'js/controlador_favoritos.js' %}"></script>
+./inventario2.py:54: "favoritos": r"favorit",
+
+-- comparador --
+./apps/authentication/templates/authentication/mis_joyas_ocultas.html:198: <p class="text-muted italic mb-3">Aún no has compartido ningún secreto local.</p>
+./apps/bookings/templates/bookings/checkout.html:60: // 2. Traemos la clave secreta compartida configurada en tu backend
+./apps/bookings/views.py:20: # Clave secreta criptográfica compartida con la pasarela simulada
+./apps/bookings/views.py:122: # Comparación inmune a ataques de tiempo (Timing Attacks)
+./apps/bookings/views.py:123: if hmac.compare_digest(firma_recibida, firma_calculada):
+./apps/inventory/templates/inventory/explorar_paquetes.html:10: <p class="text-muted mb-0">Encuentra y compara las mejores joyas turísticas disponibles.</p>
+./apps/inventory/templates/inventory/explorar_paquetes.html:19: {% if paquetes_a_comparar %}
+./apps/inventory/templates/inventory/explorar_paquetes.html:22: <h2 class="h5 fw-bold text-dark mb-0">📊 Tabla Comparativa de Destinos</h2>
+./apps/inventory/templates/inventory/explorar_paquetes.html:23: <a href="{% url 'inventory:limpiar_comparacion' %}" class="btn btn-sm btn-outline-danger rounded-pill px-3">
+./apps/inventory/templates/inventory/explorar_paquetes.html:24: 🗑️ Limpiar Comparador
+./apps/inventory/templates/inventory/explorar_paquetes.html:33: {% for p in paquetes_a_comparar %}
+./apps/inventory/templates/inventory/explorar_paquetes.html:41: {% for p in paquetes_a_comparar %}
+
+-- temporada --
+./apps/authentication/templates/authentication/historial_compras.html:60: <p class="text-muted mb-4">Revisa nuestras promociones de temporada y lánzate a descubrir el mapa.</p>
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:15: <h1 class="text-3xl font-bold text-gray-800">Gestión de Temporadas y Precios Dinámicos</h1>
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:33: {% if temporada_editar %}Editar Temporada: {{ temporada_editar.nombre }}{% else %}Nueva Temporada{% endif %}
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:39: <input type="text" name="nombre" value="{{ temporada_editar.nombre|default:'' }}" placeholder="Ej: Alta Verano 2026" required class="mt-1 block w-full
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:45: <input type="date" name="fecha_inicio" value="{{ temporada_editar.fecha_inicio|date:'Y-m-d' }}" required class="mt-1 block w-full rounded-md border bo
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:49: <input type="date" name="fecha_fin" value="{{ temporada_editar.fecha_fin|date:'Y-m-d' }}" required class="mt-1 block w-full rounded-md border border-g
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:57: <option value="{{ valor }}" {% if temporada_editar.condicion_climatica == valor %}selected{% endif %}>{{ etiqueta }}</option>
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:64: <input type="number" name="factor_precio" step="0.01" min="0.01" value="{{ temporada_editar.factor_precio|default:'1.00' }}" required class="mt-1 bloc
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:69: {% if temporada_editar %}Actualizar Regla{% else %}Guardar Regla Dinámica{% endif %}
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:72: {% if temporada_editar %}
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:73: <a href="{% url 'gestion_temporadas' %}" class="block text-center text-sm text-gray-500 hover:underline mt-2">Cancelar Edición</a>
+./apps/gestion/templates/gestion/ventas/gestion_temporadas.html:82: <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Temporada / Clima</th>
+
+-- cercania --
+./apps/authentication/templates/authentication/feed_joyas.html:51: <option value="cercania" {% if orden_seleccionado == 'cercania' %}selected{% endif %}>📍 Más cercanos primero</option>
+./inventario2.py:57: "cercania": r"haversine|cercan|geolocation",
+./static/js/filtro_distancia.js:8: if (navigator.geolocation) {
+./static/js/filtro_distancia.js:9: navigator.geolocation.getCurrentPosition(
+./static/js/leaflet.js:5: !function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"function"==typeof define&&define.amd?define(["exports"],e):e((t="undef
+
+-- correo --
+./apps/authentication/views.py:5: from django.core.mail import send_mail
+./apps/authentication/views.py:121: # Pon esto justo antes del send_mail para saltarte cualquier problema de backend
+./apps/authentication/views.py:122: send_mail(asunto, mensaje, email_desde, email_para, fail_silently=False)
+./apps/authentication/views.py:235: send_mail(asunto, mensaje, settings.DEFAULT_FROM_EMAIL, [usuario.email], fail_silently=False)
+./apps/authentication/views.py:274: send_mail(
+./inventario2.py:58: "correo": r"send_mail|EMAIL_BACKEND|EmailMessage",
+./inventario2.py:85: for k in ("DEBUG", "LANGUAGE_CODE", "TIME_ZONE", "ALLOWED_HOSTS", "AUTH_USER_MODEL", "EMAIL_BACKEND", "LOGIN_URL"):
+./srti_core/settings.py:152: EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+
+-- bloqueo de cuenta --
+./apps/authentication/admin.py:22: list_display = ['email', 'nombre', 'apellido', 'is_active', 'intentos_fallidos', 'bloqueado_hasta', 'is_staff']
+./apps/authentication/admin.py:41: ('Control de Seguridad (Fuerza Bruta)', {'fields': ('intentos_fallidos', 'bloqueado_hasta')}),
+./apps/authentication/models.py:32: intentos_fallidos = models.IntegerField(default=0)
+./apps/authentication/models.py:33: bloqueado_hasta = models.DateTimeField(null=True, blank=True)
+./apps/authentication/views.py:38: if usuario.bloqueado_hasta and timezone.now() < usuario.bloqueado_hasta:
+./apps/authentication/views.py:39: tiempo_restante = usuario.bloqueado_hasta - timezone.now()
+./apps/authentication/views.py:58: user_autenticado.intentos_fallidos = 0
+./apps/authentication/views.py:59: user_autenticado.bloqueado_hasta = None
+./apps/authentication/views.py:67: usuario.intentos_fallidos += 1
+./apps/authentication/views.py:69: if usuario.intentos_fallidos >= 3:
+./apps/authentication/views.py:70: usuario.bloqueado_hasta = timezone.now() + timedelta(minutes=15)
+./apps/authentication/views.py:73: intentos_restantes = 3 - usuario.intentos_fallidos
+
+-- auditoria --
+./apps/authentication/admin.py:3: from .models import Usuario, Rol, UsuarioRol, Auditoria
+./apps/authentication/admin.py:57: admin.site.register(Auditoria)
+./apps/authentication/models.py:80: class Auditoria(models.Model):
+./apps/authentication/models.py:86: related_name='auditorias'
+./apps/authentication/models.py:95: db_table = 'auditoria_logs'
+./apps/authentication/models.py:107: Auditoria.objects.create(
+./apps/authentication/models.py:119: Auditoria.objects.create(
+./apps/authentication/models.py:130: Auditoria.objects.create(
+./apps/bookings/views.py:17: from apps.authentication.models import Auditoria
+./apps/bookings/views.py:84: Auditoria.objects.create(
+./inventario2.py:60: "auditoria": r"Auditoria",
+
+== PLANTILLAS Y JS ==
+HTML: ['apps/authentication/templates/authentication/dashboard.html', 'apps/authentication/templates/authentication/enlace_expirado.html', 'apps/authentication/templates/authentication/feed_joyas.html', 'apps/authentication/templates/authentication/historial_compras.html', 'apps/authentication/templates/authentication/login.html', 'apps/authentication/templates/authentication/mis_favoritos.html', 'apps/authentication/templates/authentication/mis_joyas_ocultas.html', 'apps/authentication/templates/authentication/modales/modal_crear_poi.html', 'apps/authentication/templates/authentication/modales/modal_editar_perfil.html', 'apps/authentication/templates/authentication/modales/modal_historial_viajes.html', 'apps/authentication/templates/authentication/perfil.html', 'apps/authentication/templates/authentication/registro.html', 'apps/authentication/templates/authentication/restablecer_password_nuevo.html', 'apps/authentication/templates/authentication/solicitar_restablecimiento.html', 'apps/authentication/templates/authentication/solicitud_enviada.html', 'apps/authentication/templates/authentication/verificacion_pendiente.html', 'apps/bookings/templates/bookings/checkout.html', 'apps/bookings/templates/bookings/confirmar_reserva.html', 'apps/bookings/templates/bookings/exito_pago.html', 'apps/bookings/templates/bookings/reporte_ventas.html', 'apps/gestion/templates/gestion/admin/partials/usuarios_table_rows.html', 'apps/gestion/templates/gestion/admin/usuario_form.html', 'apps/gestion/templates/gestion/admin/usuarios_list.html', 'apps/gestion/templates/gestion/moderador/bandeja_moderacion.html', 'apps/gestion/templates/gestion/ventas/administrar_pois.html', 'apps/gestion/templates/gestion/ventas/destino_confirm_delete.html', 'apps/gestion/templates/gestion/ventas/destino_form.html', 'apps/gestion/templates/gestion/ventas/destino_lista.html', 'apps/gestion/templates/gestion/ventas/editar_poi.html', 'apps/gestion/templates/gestion/ventas/gestion_temporadas.html', 'apps/gestion/templates/gestion/ventas/hotel_confirm_delete.html', 'apps/gestion/templates/gestion/ventas/hotel_form.html', 'apps/gestion/templates/gestion/ventas/hotel_list.html', 'apps/gestion/templates/gestion/ventas/paquete_form.html', 'apps/gestion/templates/gestion/ventas/paquete_lista.html', 'apps/gestion/templates/gestion/ventas/ruta_confirm_delete.html', 'apps/gestion/templates/gestion/ventas/ruta_form.html', 'apps/gestion/templates/gestion/ventas/ruta_list.html', 'apps/gestion/templates/gestion/ventas/servicio_confirm_delete.html', 'apps/gestion/templates/gestion/ventas/servicio_form.html', 'apps/gestion/templates/gestion/ventas/servicio_list.html', 'apps/inventory/templates/inventory/checkout_simulado.html', 'apps/inventory/templates/inventory/cola_moderacion.html', 'apps/inventory/templates/inventory/detalle.html', 'apps/inventory/templates/inventory/exito.html', 'apps/inventory/templates/inventory/explorar_paquetes.html', 'apps/inventory/templates/inventory/lista.html', 'apps/inventory/templates/inventory/proponer_poi.html', 'apps/landing/templates/landing/gracias.html', 'apps/landing/templates/landing/index.html', 'templates/base.html', 'templates/base_dashboard.html']
+JS: ['static/js/bootstrap.bundle.min.js', 'static/js/calculo_duracion.js', 'static/js/confirmaciones.js', 'static/js/controlador_favoritos.js', 'static/js/detalle_reserva.js', 'static/js/editar_galeria.js', 'static/js/eliminar_poi.js', 'static/js/favoritos.js', 'static/js/filtro_distancia.js', 'static/js/gestion.js', 'static/js/gestion_imagenes.js', 'static/js/gestion_paradas.js', 'static/js/hotel_js_integration.js', 'static/js/hoteles_habitacion.js', 'static/js/leaflet.js', 'static/js/mapa_poi.js', 'static/js/modal_galeria.js', 'static/js/preview_images.js', 'static/js/reserva_hotel.js']
+
+== AJUSTES Y DATOS ==
+DEBUG = True
+LANGUAGE_CODE = es
+TIME_ZONE = UTC
+ALLOWED_HOSTS = []
+AUTH_USER_MODEL = authentication.Usuario
+EMAIL_BACKEND = django.core.mail.backends.smtp.EmailBackend
+LOGIN_URL = authentication:login
+SECRET_KEY = definido (valor oculto)
+SECRET_KEY_FALLBACKS = definido (valor oculto)
+filas authentication.Usuario: 1
+filas authentication.Rol: 0
+filas authentication.UsuarioRol: 0
+filas authentication.Auditoria: 4
+filas inventory.Categoria: 1
+filas inventory.Paquete: 1
+filas inventory.ItinerarioDia: 0
+filas inventory.Hotel: 1
+filas inventory.InventarioHabitacion: 1
+filas inventory.GuiaTuristico: 1
+filas inventory.AsignacionLogistica: 1
+filas inventory.PuntoDeInteres: 0
+filas bookings.Reserva: 2
+filas bookings.Pago: 2
+filas landing.LeadInformativo: 0
+
+== EJECUCION DE PRUEBAS POR APP ==
+
+--- manage.py test apps.authentication ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test apps.inventory ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test apps.bookings ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test apps.landing ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test apps.core_intelligence ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test apps.gestion ---
+, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/base.py", line 459, in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/core/management/commands/test.py", line 68, in handle
+    failures = test_runner.run_tests(test_labels)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 1054, in run_tests
+    suite = self.build_suite(test_labels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 909, in build_suite
+    tests = self.load_tests_for_label(label, discover_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/lib/python3.12/site-packages/django/test/runner.py", line 890, in load_tests_for_label
+    tests = self.test_loader.discover(start_dir=label, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 303, in discover
+    self._top_level_dir = self._get_directory_containing_module(top_part)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 314, in _get_directory_containing_module
+    full_path = os.path.abspath(module.__file__)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 415, in abspath
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+--- manage.py test tests ---
+Found 1 test(s).
+Skipping setup of unused database(s): default.
+System check identified no issues (0 silenced).
+test_plan_6 (unittest.loader._FailedTest.test_plan_6) ... ERROR
+
+======================================================================
+ERROR: test_plan_6 (unittest.loader._FailedTest.test_plan_6)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_plan_6
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/vivian/Descargas/CAMILASORIA-H4-COD/tests/test_plan_6.py", line 11, in <module>
+    from openpyxl import load_workbook
+ModuleNotFoundError: No module named 'openpyxl'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+
+--- pytest ---
+/home/vivian/Descargas/CAMILASORIA-H4-COD/venv/bin/python3: No module named pytest
+
+--- migraciones pendientes ---
+No changes detected
+
+== GIT ==
+M Credenciales.txt
+ M "ENLACE_M\303\201GICO.txt"
+ M apps/authentication/__pycache__/forms.cpython-312.pyc
+ M apps/authentication/__pycache__/forms.cpython-313.pyc
+ M apps/authentication/__pycache__/models.cpython-312.pyc
+ M apps/authentication/__pycache__/models.cpython-313.pyc
+ M apps/authentication/__pycache__/urls.cpython-312.pyc
+ M apps/authentication/__pycache__/urls.cpython-313.pyc
+ M apps/authentication/__pycache__/views.cpython-312.pyc
+ M apps/authentication/__pycache__/views.cpython-313.pyc
+ M apps/authentication/forms.py
+ M apps/authentication/migrations/0001_initial.py
+ M apps/authentication/migrations/__pycache__/0001_initial.cpython-312.pyc
+ D apps/authentication/migrations/__pycache__/0001_initial.cpython-313.pyc
+ D apps/authentication/migrations/__pycache__/0002_auditoria.cpython-313.pyc
+ D apps/authentication/migrations/__pycache__/0003_usuario_bloqueado_hasta_usuario_intentos_fallidos_and_more.cpython-313.pyc
+ D apps/authentication/migrations/__pycache__/0004_alter_usuario_foto_perfil.cpython-313.pyc
+ D apps/authentication/migrations/__pycache__/__init__.cpython-313.pyc
+ M apps/authentication/models.py
+ M apps/authentication/templates/authentication/dashboard.html
+ M apps/authentication/templates/authentication/login.html
+ M apps/authentication/templates/authentication/perfil.html
+ M apps/authentication/templates/authentication/registro.html
+ M apps/authentication/templates/authentication/restablecer_password_nuevo.html
+ M apps/authentication/templates/authen
+* main
+  remotes/origin/main
+origin	https://github.com/CamilaSoria/PII2-.git (fetch)
+origin	https://github.com/CamilaSoria/PII2-.git (push)
