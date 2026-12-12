@@ -1,0 +1,184 @@
+== ENTORNO ==
+Python 3.12.3
+asgiref==3.12.1
+Django==5.0.6
+django-admin-interface==0.32.0
+django-colorfield==0.14.0
+pillow==12.3.0
+python-slugify==8.0.4
+sqlparse==0.6.0
+text-unidecode==1.3
+
+
+== LINEAS DE CODIGO ==
+.py 57 archivos 3659 lineas
+.html 52 archivos 6492 lineas
+.js 19 archivos 1687 lineas
+.css 6 archivos 1413 lineas
+Archivos de pruebas: ['./test_webhook.py', './apps/landing/tests.py', './apps/authentication/tests.py', './apps/bookings/tests.py', './apps/inventory/tests.py', './apps/gestion/tests.py', './apps/core_intelligence/tests.py', './tests/test_plan_6.py']
+
+== MODELOS ==
+BASE DE DATOS: django.db.backends.sqlite3
+APPS: ['admin_interface', 'colorfield', 'django_extensions', 'apps.authentication', 'apps.core_intelligence', 'apps.inventory', 'apps.bookings.apps.BookingsConfig', 'apps.landing']
+MIDDLEWARE: ['django.middleware.security.SecurityMiddleware', 'django.contrib.sessions.middleware.SessionMiddleware', 'django.middleware.common.CommonMiddleware', 'django.middleware.csrf.CsrfViewMiddleware', 'django.contrib.auth.middleware.AuthenticationMiddleware', 'django.contrib.messages.middleware.MessageMiddleware', 'django.middleware.clickjacking.XFrameOptionsMiddleware']
+admin_interface.Theme: id:AutoField, name:CharField, active:BooleanField, title:CharField, title_color:CharField, title_visible:BooleanField, logo:FileField, logo_color:CharField, logo_max_width:PositiveSmallIntegerField, logo_max_height:PositiveSmallIntegerField, logo_visible:BooleanField, favicon:FileField, env_name:CharField, env_color:CharField, env_visible_in_header:BooleanField, env_visible_in_favicon:BooleanField, language_chooser_active:BooleanField, language_chooser_control:CharField, language_chooser_display:CharField, css_header_background_color:CharField, css_header_text_color:CharField, css_header_link_color:CharField, css_header_link_hover_color:CharField, css_module_background_color:CharField, css_module_background_selected_color:CharField, css_module_text_color:CharField, css_module_link_color:CharField, css_module_link_selected_color:CharField, css_module_link_hover_color:CharField, css_module_rounded_corners:BooleanField, css_generic_link_color:CharField, css_generic_link_hover_color:CharField, css_generic_link_active_color:CharField, css_save_button_background_color:CharField, css_save_button_background_hover_color:CharField, css_save_button_text_color:CharField, css_delete_button_background_color:CharField, css_delete_button_background_hover_color:CharField, css_delete_button_text_color:CharField, related_modal_active:BooleanField, related_modal_background_color:CharField, related_modal_background_opacity:CharField, related_modal_rounded_corners:BooleanField, related_modal_close_button_visible:BooleanField, list_filter_highlight:BooleanField, list_filter_dropdown:BooleanField, list_filter_sticky:BooleanField, list_filter_removal_links:BooleanField, foldable_apps:BooleanField, show_fieldsets_as_tabs:BooleanField, show_inlines_as_tabs:BooleanField, collapsible_stacked_inlines:BooleanField, collapsible_stacked_inlines_collapsed:BooleanField, collapsible_tabular_inlines:BooleanField, collapsible_tabular_inlines_collapsed:BooleanField, recent_actions_visible:BooleanField, form_actions_sticky:BooleanField, form_submit_sticky:BooleanField, form_pagination_sticky:BooleanField
+authentication.Usuario: logentry:ForeignKey->LogEntry, roles_asignados:ForeignKey->UsuarioRol, auditorias:ForeignKey->Auditoria, puntodeinteres:ForeignKey->PuntoDeInteres, reservas:ForeignKey->Reserva, id:BigAutoField, password:CharField, last_login:DateTimeField, is_superuser:BooleanField, email:CharField, nombre:CharField, apellido:CharField, telefono:CharField, foto_perfil:CharField, idioma_preferido:CharField, fecha_nacimiento:DateField, pais_origen:CharField, intentos_fallidos:IntegerField, bloqueado_hasta:DateTimeField, is_active:BooleanField, is_staff:BooleanField, date_joined:DateTimeField, preferencias_json:JSONField, groups:ManyToManyField->Group, user_permissions:ManyToManyField->Permission
+authentication.Rol: usuariorol:ForeignKey->UsuarioRol, id_rol:AutoField, nombre_rol:CharField, descripcion:TextField, fecha_creacion:DateTimeField
+authentication.UsuarioRol: id_usuario_rol:AutoField, usuario:ForeignKey->Usuario, rol:ForeignKey->Rol, fecha_asignacion:DateTimeField
+authentication.Auditoria: id:BigAutoField, usuario:ForeignKey->Usuario, accion:CharField, tabla_afectada:CharField, detalles:TextField, direccion_ip:GenericIPAddressField, fecha_hora:DateTimeField
+inventory.Categoria: paquete:ForeignKey->Paquete, id:BigAutoField, nombre:CharField
+inventory.Paquete: itinerarios:ForeignKey->ItinerarioDia, habitaciones_inventario:ForeignKey->InventarioHabitacion, reservas_asociadas:ForeignKey->Reserva, leadinformativo:ForeignKey->LeadInformativo, id:BigAutoField, nombre:CharField, descripcion:TextField, categoria:ForeignKey->Categoria, duracion_dias:IntegerField, precio:DecimalField, dificultad:CharField, cupos_totales:IntegerField, esta_activo:BooleanField, imagen_url:CharField, calificacion_promedio:DecimalField
+inventory.ItinerarioDia: id:BigAutoField, paquete:ForeignKey->Paquete, dia_numero:IntegerField, titulo:CharField, descripcion:TextField
+inventory.Hotel: habitaciones:ForeignKey->InventarioHabitacion, id:BigAutoField, nombre:CharField, ciudad:CharField
+inventory.InventarioHabitacion: reservas_habitacion:ForeignKey->Reserva, id:BigAutoField, hotel:ForeignKey->Hotel, paquete:ForeignKey->Paquete, tipo_habitacion:CharField, precio_por_noche:DecimalField, cupo_total:IntegerField, cupo_disponible:IntegerField
+inventory.GuiaTuristico: asignacionlogistica:ForeignKey->AsignacionLogistica, id:BigAutoField, nombre:CharField, idiomas:CharField, especialidad:CharField, esta_disponible:BooleanField
+inventory.AsignacionLogistica: id:BigAutoField, reserva:OneToOneField->Reserva, guia:ForeignKey->GuiaTuristico, fecha_asignacion:DateTimeField, notas_operaciones:TextField
+inventory.PuntoDeInteres: id:BigAutoField, proponente:ForeignKey->Usuario, nombre:CharField, descripcion:TextField, ubicacion:CharField, estado:CharField, motivo_moderacion:TextField, fecha_propuesta:DateTimeField
+bookings.Reserva: asignacion_guia:OneToOneField->AsignacionLogistica, pagos:ForeignKey->Pago, id_reserva:AutoField, usuario:ForeignKey->Usuario, paquete:ForeignKey->Paquete, habitacion_inventario:ForeignKey->InventarioHabitacion, noches_hotel:PositiveSmallIntegerField, cantidad_pasajeros:PositiveSmallIntegerField, fecha_reserva:DateTimeField, fecha_viaje:DateField, monto_total:DecimalField, estado_pago:CharField, transaccion_pago_id:CharField
+bookings.Pago: id:BigAutoField, reserva:ForeignKey->Reserva, monto:DecimalField, metodo:CharField, estado:CharField, transaccion_id:CharField, fecha_pago:DateTimeField
+landing.LeadInformativo: id:BigAutoField, nombre:CharField, apellido:CharField, email:CharField, telefono:CharField, paquete_interes:ForeignKey->Paquete, cantidad_personas:PositiveIntegerField, fecha_viaje_tentativa:DateField, fecha_registro:DateTimeField, atendido:BooleanField
+
+== RUTAS ==
+ | landing
+gracias/ | gracias
+admin/ | index
+admin/login/ | login
+admin/logout/ | logout
+admin/password_change/ | password_change
+admin/password_change/done/ | password_change_done
+admin/autocomplete/ | autocomplete
+admin/jsi18n/ | jsi18n
+admin/r/<int:content_type_id>/<path:object_id>/ | view_on_site
+admin/admin_interface/theme/ | admin_interface_theme_changelist
+admin/admin_interface/theme/add/ | admin_interface_theme_add
+admin/admin_interface/theme/<path:object_id>/history/ | admin_interface_theme_history
+admin/admin_interface/theme/<path:object_id>/delete/ | admin_interface_theme_delete
+admin/admin_interface/theme/<path:object_id>/change/ | admin_interface_theme_change
+admin/admin_interface/theme/<path:object_id>/ | None
+admin/auth/group/ | auth_group_changelist
+admin/auth/group/add/ | auth_group_add
+admin/auth/group/<path:object_id>/history/ | auth_group_history
+admin/auth/group/<path:object_id>/delete/ | auth_group_delete
+admin/auth/group/<path:object_id>/change/ | auth_group_change
+admin/auth/group/<path:object_id>/ | None
+admin/authentication/usuario/<id>/password/ | auth_user_password_change
+admin/authentication/usuario/ | authentication_usuario_changelist
+admin/authentication/usuario/add/ | authentication_usuario_add
+admin/authentication/usuario/<path:object_id>/history/ | authentication_usuario_history
+admin/authentication/usuario/<path:object_id>/delete/ | authentication_usuario_delete
+admin/authentication/usuario/<path:object_id>/change/ | authentication_usuario_change
+admin/authentication/usuario/<path:object_id>/ | None
+admin/authentication/rol/ | authentication_rol_changelist
+admin/authentication/rol/add/ | authentication_rol_add
+admin/authentication/rol/<path:object_id>/history/ | authentication_rol_history
+admin/authentication/rol/<path:object_id>/delete/ | authentication_rol_delete
+admin/authentication/rol/<path:object_id>/change/ | authentication_rol_change
+admin/authentication/rol/<path:object_id>/ | None
+admin/authentication/usuariorol/ | authentication_usuariorol_changelist
+admin/authentication/usuariorol/add/ | authentication_usuariorol_add
+admin/authentication/usuariorol/<path:object_id>/history/ | authentication_usuariorol_history
+admin/authentication/usuariorol/<path:object_id>/delete/ | authentication_usuariorol_delete
+admin/authentication/usuariorol/<path:object_id>/change/ | authentication_usuariorol_change
+admin/authentication/usuariorol/<path:object_id>/ | None
+admin/authentication/auditoria/ | authentication_auditoria_changelist
+admin/authentication/auditoria/add/ | authentication_auditoria_add
+admin/authentication/auditoria/<path:object_id>/history/ | authentication_auditoria_history
+admin/authentication/auditoria/<path:object_id>/delete/ | authentication_auditoria_delete
+admin/authentication/auditoria/<path:object_id>/change/ | authentication_auditoria_change
+admin/authentication/auditoria/<path:object_id>/ | None
+admin/inventory/categoria/ | inventory_categoria_changelist
+admin/inventory/categoria/add/ | inventory_categoria_add
+admin/inventory/categoria/<path:object_id>/history/ | inventory_categoria_history
+admin/inventory/categoria/<path:object_id>/delete/ | inventory_categoria_delete
+admin/inventory/categoria/<path:object_id>/change/ | inventory_categoria_change
+admin/inventory/categoria/<path:object_id>/ | None
+admin/inventory/paquete/ | inventory_paquete_changelist
+admin/inventory/paquete/add/ | inventory_paquete_add
+admin/inventory/paquete/<path:object_id>/history/ | inventory_paquete_history
+admin/inventory/paquete/<path:object_id>/delete/ | inventory_paquete_delete
+admin/inventory/paquete/<path:object_id>/change/ | inventory_paquete_change
+admin/inventory/paquete/<path:object_id>/ | None
+admin/inventory/hotel/ | inventory_hotel_changelist
+admin/inventory/hotel/add/ | inventory_hotel_add
+admin/inventory/hotel/<path:object_id>/history/ | inventory_hotel_history
+admin/inventory/hotel/<path:object_id>/delete/ | inventory_hotel_delete
+admin/inventory/hotel/<path:object_id>/change/ | inventory_hotel_change
+admin/inventory/hotel/<path:object_id>/ | None
+admin/inventory/inventariohabitacion/ | inventory_inventariohabitacion_changelist
+admin/inventory/inventariohabitacion/add/ | inventory_inventariohabitacion_add
+admin/inventory/inventariohabitacion/<path:object_id>/history/ | inventory_inventariohabitacion_history
+admin/inventory/inventariohabitacion/<path:object_id>/delete/ | inventory_inventariohabitacion_delete
+admin/inventory/inventariohabitacion/<path:object_id>/change/ | inventory_inventariohabitacion_change
+admin/inventory/inventariohabitacion/<path:object_id>/ | None
+admin/inventory/puntodeinteres/ | inventory_puntodeinteres_changelist
+admin/inventory/puntodeinteres/add/ | inventory_puntodeinteres_add
+admin/inventory/puntodeinteres/<path:object_id>/history/ | inventory_puntodeinteres_history
+admin/inventory/puntodeinteres/<path:object_id>/delete/ | inventory_puntodeinteres_delete
+admin/inventory/puntodeinteres/<path:object_id>/change/ | inventory_puntodeinteres_change
+admin/inventory/puntodeinteres/<path:object_id>/ | None
+admin/inventory/guiaturistico/ | inventory_guiaturistico_changelist
+admin/inventory/guiaturistico/add/ | inventory_guiaturistico_add
+admin/inventory/guiaturistico/<path:object_id>/history/ | inventory_guiaturistico_history
+admin/inventory/guiaturistico/<path:object_id>/delete/ | inventory_guiaturistico_delete
+admin/inventory/guiaturistico/<path:object_id>/change/ | inventory_guiaturistico_change
+admin/inventory/guiaturistico/<path:object_id>/ | None
+admin/inventory/asignacionlogistica/ | inventory_asignacionlogistica_changelist
+admin/inventory/asignacionlogistica/add/ | inventory_asignacionlogistica_add
+admin/inventory/asignacionlogistica/<path:object_id>/history/ | inventory_asignacionlogistica_history
+admin/inventory/asignacionlogistica/<path:object_id>/delete/ | inventory_asignacionlogistica_delete
+admin/inventory/asignacionlogistica/<path:object_id>/change/ | inventory_asignacionlogistica_change
+admin/inventory/asignacionlogistica/<path:object_id>/ | None
+admin/bookings/reserva/ | bookings_reserva_changelist
+admin/bookings/reserva/add/ | bookings_reserva_add
+admin/bookings/reserva/<path:object_id>/history/ | bookings_reserva_history
+admin/bookings/reserva/<path:object_id>/delete/ | bookings_reserva_delete
+admin/bookings/reserva/<path:object_id>/change/ | bookings_reserva_change
+admin/bookings/reserva/<path:object_id>/ | None
+admin/bookings/pago/ | bookings_pago_changelist
+admin/bookings/pago/add/ | bookings_pago_add
+admin/bookings/pago/<path:object_id>/history/ | bookings_pago_history
+admin/bookings/pago/<path:object_id>/delete/ | bookings_pago_delete
+admin/bookings/pago/<path:object_id>/change/ | bookings_pago_change
+admin/bookings/pago/<path:object_id>/ | None
+admin/^(?P<app_label>admin_interface|auth|authentication|inventory|bookings)/$ | app_list
+admin/(?P<url>.*)$ | None
+auth/login/ | login
+auth/logout/ | logout
+auth/dashboard/ | dashboard
+auth/registro/ | registro
+auth/perfil/ | perfil
+auth/recuperar-password/ | solicitar_restablecimiento
+auth/restablecer/<str:token>/ | restablecer_password_confirmar
+auth/password-change/ | password_change
+auth/verificacion-pendiente/ | verificacion_pendiente
+auth/activar/<str:token>/ | activar_cuenta
+auth/reenviar-enlace/ | reenviar_enlace
+catalogo/ | lista_paquetes
+catalogo/<int:pk>/ | detalle_paquete
+reservas/reservar/<int:paquete_id>/ | crear_reserva_transaccional
+reservas/cancelar/<int:reserva_id>/ | cancelar_reserva_turista
+reservas/webhook-pagos/ | webhook_pagos
+reservas/checkout/<int:reserva_id>/ | checkout_pago
+reservas/reportes/ | reporte_ventas
+
+== PRUEBAS ==
+🚀 Iniciando simulación de Servidor Bancario...
+📦 Enviando Payload: {'reserva_id': 10, 'estado': 'aprobado', 'transaccion_id': 'TXN-99887766'}
+🔒 Firma Digital Generada (X-Signature): 573f1b65dedb3d4fd1f34aa51fc11c32656ca795236c9bd2ad1bf05acd09ccea
+
+✅ Respuesta del servidor Django: {"error": "Orden de pago pendiente no encontrada"}
+Found 0 test(s).
+Skipping setup of unused database(s): default.
+System check identified no issues (0 silenced).
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+
+== GIT ==
+Commits: 1
+Dias con actividad: 1 | primero: 2026-10-22 | Cierre del HITO3 | ultimo: 2026-10-22 | Cierre del HITO3
+Commits por fecha: {'2026-10-22': 1}
+Todos los mensajes:
+2026-10-22 | Cierre del HITO3
